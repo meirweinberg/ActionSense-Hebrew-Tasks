@@ -99,7 +99,7 @@ Evaluating generative lists is complex. We developed a robust pipeline:
 
 ```text
 ├── Code/                         # Python scripts and notebooks
-│   ├── outputs/                  # Saved model adapters (LoRA)
+│   ├── outputs/                  # (Not included in repo - generated during training)
 │   ├── create_dataset.ipynb      # Synthetic data generation notebook
 │   ├── create_train_test_from_data.py
 │   ├── 1_evaluate_baseline.py
