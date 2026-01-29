@@ -140,6 +140,4 @@ Evaluating generative lists is complex. We developed a robust pipeline:
 * **Yael Reina**
 
 ---
-*Submitted as part of the LLM Course Final Project, under the supervision of Dr. Alexander (Sasha) Apartsin.*"# ActionSense-Hebrew-Tasks" 
-"# ActionSense-Hebrew-Tasks" 
-"# ActionSense-Hebrew-Tasks" 
+*Submitted as part of the LLM Course Final Project, under the supervision of Dr. Alexander (Sasha) Apartsin.*
